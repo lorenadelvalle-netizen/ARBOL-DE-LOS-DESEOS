@@ -1,0 +1,8 @@
+{
+  "name": "arbol-de-los-deseos",
+  "version": "1.0.0",
+  "description": "Árbol de Navidad virtual donde cada persona deja una carta",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
